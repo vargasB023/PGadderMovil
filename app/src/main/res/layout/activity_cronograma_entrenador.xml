@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Views.CronogramaEntrenadorEquipo"
+    android:background="@color/white">
+
+    <include
+        android:id="@+id/header"
+        layout="@layout/header_app"/>
+
+    <!-- ScrollView que contiene TODO el contenido deslizable -->
+    <ScrollView
+        android:id="@+id/scrollViewContenido"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:layout_constraintBottom_toTopOf="@id/footer">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Btn para mostrar/ocultar calendario -->
+            <ImageView
+                android:id="@+id/btnMostrarCalendario"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_gravity="end"
+                android:src="@drawable/calendario2"
+                android:contentDescription="Mostrar calendario"/>
+
+            <!-- Contenedor para el calendario -->
+            <LinearLayout
+                android:id="@+id/contenedorCalendario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginHorizontal="16dp"
+                android:orientation="vertical"
+                android:background="@drawable/fondo_calendario"
+                android:padding="8dp">
+
+                <!-- El calendario se agrega aqui -->
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/filtroBotones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="16dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnTodos"
+                    style="@style/FilterButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/azuloscuro"
+                    android:text="Todos"
+                    android:textColor="@color/blancoFooter"
+                    android:ellipsize="none"
+                    android:singleLine="true"
+                    app:iconGravity="textStart"
+                    app:iconPadding="4dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEntrenamientos"
+                    style="@style/FilterButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/blancoFooter"
+                    android:text="Entrenamiento"
+                    android:textColor="@color/azuloscuro"
+                    android:ellipsize="none"
+                    android:singleLine="true" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPartidos"
+                    style="@style/FilterButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/blancoFooter"
+                    android:text="Partidos"
+                    android:textColor="@color/azuloscuro"
+                    android:ellipsize="none"
+                    android:singleLine="true" />
+            </LinearLayout>
+
+
+            <!-- Mensaje de eventos -->
+            <TextView
+                android:id="@+id/tvMensajeEventos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:textSize="18sp"
+                android:textColor="@color/azuloscuro"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:visibility="gone" />
+
+            <!-- LinearLayout para mostrar los eventos dinámicamente -->
+            <LinearLayout
+                android:id="@+id/linearLayoutEventos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:orientation="vertical" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <include
+        android:id="@+id/footer"
+        layout="@layout/footer_app"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

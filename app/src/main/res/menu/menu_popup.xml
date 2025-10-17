@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_equipo"
+        android:title="Equipo" />
+
+        <item
+        android:id="@+id/menu_plan_entrenamiento"
+        android:title="Plan de Entrenamiento" />
+
+    <item
+        android:id="@+id/menu_evaluaciones"
+        android:title="Evaluaciones" />
+
+    <item
+        android:id="@+id/menu_asistencia"
+        android:title="Asistencia" />
+
+    <item
+        android:id="@+id/menu_cerrar_sesion"
+        android:title="Cerrar sesión"
+        android:icon="@drawable/ic_salirp"/>
+</menu>

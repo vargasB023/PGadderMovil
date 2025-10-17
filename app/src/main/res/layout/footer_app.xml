@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:background="@color/white"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp"
+    android:elevation="19dp"
+    android:layout_gravity="bottom">
+
+    <LinearLayout
+        android:id="@+id/btnCronograma"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/footer_ripple"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/footercronograma"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            app:srcCompat="@drawable/cronograma"
+            app:tint="@color/footer_selector" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cronogramaf"
+            android:textSize="11sp"
+            android:textColor="@color/footer_selector" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btnInicio"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/footer_ripple"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/footerinicio"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            app:srcCompat="@drawable/inicio"
+            app:tint="@color/footer_selector" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/iniciof"
+            android:textSize="11sp"
+            android:textColor="@color/footer_selector" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btnPerfil"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/footer_ripple"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/footerperfil"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            app:srcCompat="@drawable/perfil"
+            app:tint="@color/footer_selector" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/perfilf"
+            android:textSize="11sp"
+            android:textColor="@color/footer_selector"/>
+    </LinearLayout>
+</LinearLayout>

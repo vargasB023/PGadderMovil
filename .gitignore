@@ -1,0 +1,29 @@
+# Build
+/build/
+app/build/
+*/build/
+
+# Gradle
+.gradle/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Signings
+*.jks
+*.keystore
+*.key.properties
+
+# Firebase
+app/google-services.json
+
+# Logs & cache
+*.log
+.cxx/
+.externalNativeBuild/
+
+# OS
+.DS_Store
+Thumbs.db

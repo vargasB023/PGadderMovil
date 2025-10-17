@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="azul">#1A6F9D</color>
+    <color name="azul2">#B3E5FC</color>
+    <color name="azuloscuro">#113046</color>
+    <color name="ccomentarios">#ecf0f1</color>
+    <color name="gris">#757575</color>
+    <color name="blancoFooter">#D0D0D0</color>
+    <color name="azulBtnSalida">#331E88E5</color>
+    <color name="grisclaro">#F5F5F5</color>
+
+    <color name="azuloscuro2">#1F527E</color>
+    <color name="color_dia_hoy">#113046</color>
+    <color name="color_texto_dia_hoy">#FFFFFF</color>
+    <color name="color_dia_con_evento">#E8EAF6</color>
+    <color name="color_texto_dia_con_evento">#000000</color>
+    <color name="color_texto_fin_semana">#000000</color>
+    <color name="color_texto_normal">#000000</color>
+    <color name="transparente">#00000000</color>
+    <color name="rojo">#E60404</color>
+    <color name="amarillo">#FFC107</color>
+    <color name="gris_claro">#F5F5F5</color>
+</resources>

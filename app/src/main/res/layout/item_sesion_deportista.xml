@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    card_view:cardCornerRadius="10dp"
+    card_view:cardElevation="3dp"
+    card_view:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="@color/white">
+
+        <TextView
+            android:id="@+id/tvNombreSesion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sesión 1: Cardio y Resistencia"
+            android:textStyle="bold"
+            android:textColor="@color/azuloscuro"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvDiaSesion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Día: Lunes"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:layout_marginTop="2dp" />
+
+        <TextView
+            android:id="@+id/tvDescripcionSesion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descripción: Ejercicios de coordinación y trote continuo."
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:layout_marginTop="2dp" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp"
+    card_view:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#FFFFFF">
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lesiones despues"
+            android:textStyle="bold"
+            android:textColor="@color/azuloscuro"
+            android:paddingTop="4dp"/>
+
+        <TextView
+            android:id="@+id/txtDeportistaDespues"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ID Deportista:"
+            android:textStyle="bold"
+            android:textColor="@color/azuloscuro"
+            android:paddingTop="4dp"/>
+
+
+        <TextView
+            android:id="@+id/txtIdDespues"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" Lesión Después: "
+            android:textStyle="bold"
+            android:textColor="@color/azuloscuro"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txtTipoDespues"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tipo:"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/txtFechaDespues"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fecha:"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/txtDetallesDespues"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detalles:"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/txtEventoDespues"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Evento:"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/txtGravedadDespues"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gravedad:"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:textColor="@color/black"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+

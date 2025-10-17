@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Evaluaciones"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/azuloscuro" />
+
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginTop="8dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardUseCompatPadding="true"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/white">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Evaluación Deportiva"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro" />
+                <TextView
+                    android:text="Fecha"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"/>
+                <TextView
+                    android:id="@+id/tvDepFecha"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:text="Resultados"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"/>
+                <TextView
+                    android:id="@+id/tvDepResultados"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:text="Observaciones"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"/>
+                <TextView
+                    android:id="@+id/tvDepObservaciones"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:id="@+id/tvDeportiva"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardUseCompatPadding="true"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/white">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Evaluación Física"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro" />
+                <TextView android:text="Peso" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvFisPeso" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Estatura" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvFisEstatura" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="IMC" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvFisImc" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Tasa Corporal" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvFisTasaCorporal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Sprint" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvFisSprint" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Test Course Navette" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvFisNavette" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Flexibilidad Hombro" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvFisHombro" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Agilidad" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvFisAgilidad" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView
+                    android:id="@+id/tvFisica"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardUseCompatPadding="true"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/white">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Evaluación Técnica"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro" />
+                <TextView android:text="SAQUE: Consistencia" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecSaque" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Potencia 1" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecPot1" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Técnica 1" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecTec1" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Consistencia" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecConsistencia" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Dificultad" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecDificultad" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="RECEPCIÓN: Desplazamiento" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"/>
+                <TextView android:id="@+id/tvTecRecepcion" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Técnica 2" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecTec2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Precisión" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecPrecision" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Control" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecControl" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Desplazamiento" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecDesplazamiento" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="ATAQUE: Dirección" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"/>
+                <TextView android:id="@+id/tvTecAtaque" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Técnica 3" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecTec3" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Potencia 2" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecPot2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Dirección" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecDireccion" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Colocación" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecColocacion" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Variedad de Golpes" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecVariedad" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Bloqueo" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"/>
+                <TextView android:id="@+id/tvTecBloqueo" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="Defensa" android:textStyle="bold" android:textColor="@color/azuloscuro2"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/tvTecDefensa" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView
+                    android:id="@+id/tvTecnica"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>
+
+

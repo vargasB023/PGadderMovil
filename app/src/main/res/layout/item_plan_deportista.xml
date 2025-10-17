@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:elevation="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/white">
+
+        <!-- Nombre del Plan -->
+        <TextView
+            android:id="@+id/tvNombrePlan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre del Plan"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/azuloscuro"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Objetivo -->
+        <TextView
+            android:id="@+id/tvObjetivo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Objetivo del plan"
+            android:textSize="14sp"
+            android:textColor="@color/gris"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Información del plan en dos columnas -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <!-- Columna izquierda -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Duración:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/gris" />
+
+                <TextView
+                    android:id="@+id/tvDuracion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4 semanas"
+                    android:textSize="14sp"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fecha Inicio:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/gris" />
+
+                <TextView
+                    android:id="@+id/tvFechaInicio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="01 Ene 2024"
+                    android:textSize="14sp"
+                    android:textColor="@color/azuloscuro" />
+
+            </LinearLayout>
+
+            <!-- Columna derecha -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Estado:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/gris" />
+
+                <TextView
+                    android:id="@+id/tvEstado"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Activo"
+                    android:textSize="14sp"
+                    android:textColor="@color/azul"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fecha Fin:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/gris" />
+
+                <TextView
+                    android:id="@+id/tvFechaFin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="28 Ene 2024"
+                    android:textSize="14sp"
+                    android:textColor="@color/azuloscuro" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Equipo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@color/gris_claro"
+            android:padding="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏆"
+                android:textSize="16sp"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Equipo:"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/gris" />
+
+            <TextView
+                android:id="@+id/tvEquipo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Equipo Principal"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
